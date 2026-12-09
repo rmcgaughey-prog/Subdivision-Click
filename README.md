@@ -4,13 +4,15 @@ Hear the offbeats. Add 1/8 or 1/16 to LUNA’s click.
 
 Keep LUNA’s familiar beat and add subdivisions, or build a full click from 35 short Shape sounds. Give Beat 1 its own accent and balance the beats and subdivisions for tracking or practice.
 
+<img src="assets/subdivision-click.png" width="260" alt="Subdivision Click artwork">
+
 [Download Subdivision Click](https://github.com/rmcgaughey-prog/Subdivision-Click/releases/latest)
 
 ## Install and play
 
 Use LUNA 3.1.2 or later with the stock Shape instrument and its factory sound library. Tested on macOS.
 
-1. Download `Subdivision-Click-0.6.1.lunaaddon` and double-click it to install in LUNA.
+1. Download `Subdivision-Click-0.6.2.lunaaddon` and double-click it to install in LUNA.
 2. Open a session and choose **Add Ons → Windows → Subdivision Click**.
 3. With playback stopped, choose **LUNA Click** for the built-in metronome, **LUNA + Shape** for native beats with Shape subdivisions, or **All Shape** for custom beats and subdivisions. LUNA supplies the count-in.
 4. Turn **Click on** and start playback. LUNA’s metronome button and its default **K** shortcut on macOS also control the click.

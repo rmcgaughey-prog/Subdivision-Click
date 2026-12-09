@@ -2,7 +2,7 @@
   "package_name": "Subdivision Click",
   "id": "com.rmcg.subdivision-click",
   "title": "Subdivision Click",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "manufacturer": "Subdivision Click",
   "description": "Hear the offbeats. Add 1/8 or 1/16 to LUNA’s click.",
   "sdk_version": "3.1.1.44",
@@ -18,5 +18,6 @@
   "height": 360,
   "run_hidden": true,
   "icon": "assets/subdivision-click.png",
-  "name": "Subdivision Click"
+  "name": "Subdivision Click",
+  "screenshot": "assets/subdivision-click.png"
 }
