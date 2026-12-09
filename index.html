@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subdivision Click</title>
+  <link rel="stylesheet" href="luna-tokens.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/luna.global.js"></script>
+  <script defer src="shape-click.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <main>
+    <div class="session-header">
+      <img src="assets/subdivision-click.png" width="28" height="28" alt="">
+      <p class="session" id="session">Connecting to LUNA…</p>
+      <div class="click-switch">
+        <span id="indicator" class="indicator" aria-hidden="true"></span>
+        <button class="enable" id="enable" type="button" aria-pressed="false" disabled>Click off</button>
+      </div>
+    </div>
+    <div class="body">
+      <div class="row">
+        <span id="source-label">Click source</span>
+        <div class="segments source" role="group" aria-labelledby="source-label">
+          <button data-mode="luna" aria-pressed="true" disabled>LUNA Click</button>
+          <button data-mode="hybrid" aria-pressed="false" disabled>LUNA + Shape</button>
+          <button data-mode="shape" aria-pressed="false" disabled>All Shape</button>
+        </div>
+      </div>
+      <div id="shape-panel" hidden>
+        <div class="row">
+          <span id="division-label">Subdivision</span>
+          <div class="segments" role="group" aria-labelledby="division-label">
+            <button data-rate="1/8" aria-pressed="false" disabled>1/8</button>
+            <button data-rate="1/16" aria-pressed="true" disabled>1/16</button>
+          </div>
+        </div>
+        <div class="row">
+          <label for="palette">Sound palette</label>
+          <select id="palette" disabled></select>
+        </div>
+        <div class="mixer" id="mixer"></div>
+        <div class="row mixdown">
+          <button class="enable" id="mixdown" type="button" disabled>Select mixdown range</button>
+        </div>
+      </div>
+      <p id="status" role="status" aria-live="polite">Open a session to use the click.</p>
+    </div>
+  </main>
+</body>
+</html>
